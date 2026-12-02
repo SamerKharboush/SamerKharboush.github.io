@@ -7,7 +7,7 @@ signature: assets/images/about/signature2.png
 description: "About Samer Kharboush, Senior AI/ML Engineer in Milan: LLM inference, RAG and agentic systems, healthcare and scientific AI."
 ---
 
-I’m a Senior AI/ML Engineer in the R&D Software Development team at **Digimat SPA** in Milan. I build and deploy production-grade intelligent systems for enterprise, government and research clients, and I own delivery end to end: technical discovery, architecture, AI development, agentic systems, inference optimization, LLMOps and multi-cloud deployment.
+I’m a Senior AI/ML Engineer based in Milan. I build and deploy production-grade intelligent systems for enterprise, government and research clients, and I own delivery end to end: technical discovery, architecture, AI development, agentic systems, inference optimization, LLMOps and multi-cloud deployment.
 
 ### LLM inference & agentic AI
 
@@ -21,7 +21,7 @@ I engineer a Python/TypeScript inference engine with CUDA-level optimization (qu
 - **[CARE4YOU](/2026/11/27/care4you-healthcare-ai-fhir-snomed/)**: FHIR R4/R5, SNOMED CT/Snowstorm, LLM synonym expansion and calibrated decision-model evaluation on MedNorm (27,979 descriptions); biomedical telemetry and fall detection. [Case study](https://www.digimat.it/case_study/care4you/)
 - **[DHA](/2026/11/24/dha-private-llm-rag-infrastructure/)**: private, containerized LLM/RAG infrastructure with FastAPI, LangChain, Ollama, Redis and Whisper speech-to-text.
 - **[Studio Cuscito](/2026/11/25/studio-cuscito-on-premise-fiscal-rag-assistant/)**: on-premise fiscal AI assistant with hybrid vector/BM25 retrieval on Qdrant, fine-tuning and prompt engineering.
-- **[Grano.it / CREA](/2026/11/22/grano-crea-agricultural-ai/)**: agricultural omics, geospatial pipelines and predictive models with Xarray, Dask and PyTorch Lightning. [Grano Italiano](https://granoitaliano.eu/) · [Case study](https://www.digimat.it/case_study/progetto-grano-it/)
+- **[Grano.it / CREA](/2026/11/22/grano-crea-agricultural-ai/)**: agricultural omics, geospatial pipelines and predictive models with Xarray, Dask and PyTorch Lightning. [Case study](https://www.digimat.it/case_study/progetto-grano-it/)
 - **[FBK](/2022/05/26/fbk-coronary-artery-disease-cardiac-mri/)**: coronary artery disease detection from cardiac MRI on ~42,800 records, with a reported 97% AUC-ROC.
 
 ### Open source: AIPL
