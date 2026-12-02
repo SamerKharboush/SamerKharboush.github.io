@@ -12,7 +12,7 @@ My pharmaceutical and biomedical background meets my machine learning in a set o
 
 ### Advanced AI cell counting
 
-A microscopy cell-counting pipeline combining classical image processing — Otsu thresholding and watershed — with deep-learning refinement for cell segmentation. Architectures include attention-based C-ResUNet and Swin-UNet. MLOps practices use MLflow for experiment tracking and DVC for data versioning, FastAPI for containerized serving, ONNX Runtime for inference, and unified data loading for LIVECell and COCO datasets. Repository: [AI-bio-cellcount](https://github.com/SamerKharboush/AI-bio-cellcount).
+A microscopy cell-counting pipeline combining classical image processing — Otsu thresholding and watershed — with deep-learning refinement for cell segmentation. Architectures include attention-based C-ResUNet and Swin-UNet. MLOps practices use MLflow for experiment tracking and DVC for data versioning, FastAPI for containerized serving, ONNX Runtime for inference, and unified data loading for LIVECell and COCO datasets. Repository: AI-bio-cellcount (private repository).
 
 ### Single-cell RNA-seq with QLattice Feyn
 
