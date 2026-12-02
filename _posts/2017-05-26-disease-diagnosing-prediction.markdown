@@ -1,18 +1,28 @@
 ---
 layout: post
-title:  Antibiotic-DNA-resistant-sequence
-date:   2022-09-26 14:05:55 +0300
-image:  /assets/images/blog/Dall-e.png
-author: Samer
-tags:   ML
+title: "Disease-Diagnosing Prediction"
+date: 2017-05-26 10:05:55 +03:00
+image: /assets/images/blog/disease.png
+author: Samer Kharboush
+tags: [ML, Healthcare]
+redirect_from:
+  - "/2022/09/26/amazon-increase-income-1.5-million-copy-3/"
+  - "/2017/05/26/Disease-diagnosing-Prediction/"
 ---
-
-Disease-diagnosing-Prediction
+Using machine learning with different algorithms to predict disease, this app provides clinical diagnosis assistance and is deployed as a Tkinter app offering three high-accuracy clinical-diagnosis algorithms to build a clinical decision-support layer.
 using machine learning different alghorithms to predict disease. Currently this app is deployed in a Tkinter App, and provides 3 different high accurate clinical diagnosis based on 3 different machine learning alghorithms to generate a clinical decision helping layer.
+
+For more projects visit my Github
+https://github.com/SamerKharboush/
+
+play the demo video to explain the project
+Click on image to play 👇
+
+Clinical Disease diagnosing App | Web App Demo (Flask)
 
 Want to run this project in your computer
 Follow these Steps
-Clone or Download From github: https://github.com/SamerKharboush/Disease-diagnosing-Prediction
+Clone or Download
 
 Open the terminal/DDP in project directory
 
@@ -34,4 +44,3 @@ After successful download of all above requirements, run the app using:
 
 Tkinter run
 
-Voila

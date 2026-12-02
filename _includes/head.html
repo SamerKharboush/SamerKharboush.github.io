@@ -10,9 +10,7 @@
   <meta name="theme-name" content="kross-jekyll" />
 
     
-  {% if site.author %}
-  <meta name="author" content="{{ . }}">
-  {% endif %}
+  {% if site.data.settings.author %}<meta name="author" content="{{ site.data.settings.author }}">{% endif %}
   
   <!-- ** Plugins Needed for the Project ** -->
   {% for css in site.data.plugins.css %}

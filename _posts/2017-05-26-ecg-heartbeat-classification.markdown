@@ -1,11 +1,14 @@
 ---
 layout: post
-title:  ECG Heartbeat Classification Model ML
-date:   2017-05-26 12:05:55 +0300
-image:  /assets/images/blog/ecg.PNG
-author: Samer
-tags:   ML
+title: "ECG Heartbeat Classification"
+date: 2017-05-26 12:05:55 +03:00
+image: /assets/images/blog/ecg.PNG
+author: Samer Kharboush
+tags: [ML, Healthcare]
+redirect_from:
+  - "/2017/05/26/amazon-increase-income-1.5-million-copy-5/"
 ---
+ECG heartbeat classification model trained on the MIT-BIH Arrhythmia Database, combining scikit-learn feature extraction with Keras deep learning to classify heartbeats into five arrhythmia classes.
 
 ECG Heartbeat Classification Model
 This project contains a machine learning model for classifying ECG (Electrocardiogram) heartbeats using scikit-learn and Keras.

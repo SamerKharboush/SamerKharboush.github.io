@@ -44,12 +44,12 @@ If your problem or idea is not addressed yet, [open a new issue](https://github.
 
 ## Technical Support or Questions
 
-If you have questions or need help integrating the product please [contact us](samer.elnady2@gmail.com) instead of opening an issue.
+If you have questions or need help integrating the product please [contact us](samer.elnady@gmail.com) instead of opening an issue.
 
 <!-- licence -->
 ## License
 
-Copyright (c) 2016 - Present, Designed & Developed by [SamerKharboush](https://www.samerkharboush.tk)
+Copyright (c) 2016 - Present, Designed & Developed by [SamerKharboush](https://samerkharboush.github.io/)
 
 **Code License:** Released under the [MIT](https://github.com/themefisher/kross-jekyll/blob/main/LICENSE) license.
 

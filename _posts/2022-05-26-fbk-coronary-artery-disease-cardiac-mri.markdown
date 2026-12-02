@@ -1,11 +1,15 @@
 ---
 layout: post
-title:  CAD prediction using CMRI DL on a Web App
-date:   2022-05-26 15:05:55 +0300
-image:  /assets/images/blog/cad.jpg
-author: Samer
-tags:   DL
+title: "FBK: Coronary Artery Disease Detection from Cardiac MRI"
+date: 2022-05-26 15:05:55 +03:00
+image: /assets/images/blog/cad.jpg
+author: Samer Kharboush
+tags: [DL, Healthcare]
+redirect_from:
+  - "/2022/05/26/amazon-increase-income-1.5-million-copy-2/"
 ---
+
+Early detection of coronary artery disease from MRI, reported at 97% accuracy/AUC-ROC, built on custom PyTorch/TensorFlow augmentation associated with a 32% improvement, within a clinical decision-support analytics ecosystem using 42,800 MRI records.
 
 What is coronary artery disease? Coronary artery disease (CAD) is the most common type of heart disease in the United States. It is sometimes called coronary heart disease or ischemic heart disease.
 

@@ -4,3 +4,11 @@ _site
 *.DS_Store
 Gemfile.lock
 .jekyll-cache
+*:Zone.Identifier
+*.txt
+AGENTS.md
+CLAUDE.md
+NOTES*.md
+PLAN*.md
+BRIEF*.md
+.opencode/

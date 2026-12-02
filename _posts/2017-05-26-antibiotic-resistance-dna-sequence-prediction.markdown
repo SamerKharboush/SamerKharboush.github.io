@@ -1,12 +1,14 @@
 ---
 layout: post
-title:  Antibiotic-DNA-resistant-sequence
-date:   2017-05-26 11:05:55 +0300
-image:  /assets/images/blog/resist.png
-author: Samer
-tags:   ML
+title: "Antibiotic Resistance Prediction from DNA Sequences"
+date: 2017-05-26 11:05:55 +03:00
+image: /assets/images/blog/resist.png
+author: Samer Kharboush
+tags: [ML, Bioinformatics]
+redirect_from:
+  - "/2017/05/26/amazon-increase-income-1.5-million-copy/"
 ---
-Antibiotic-DNA-resistant-sequence
+In this project I built machine learning models to predict antibiotic resistance in bacteria, focusing on Neisseria gonorrhoeae, using genomic data to identify multidrug-resistant strains early.
 In this project, you’ll have a machine learning model for predicting antibiotic resistance in bacteria. I will be focussing on a species called Neisseria gonorrhoeae, the bacteria which cause gonorrhoea. Gonorrhoea is the second most common sexually transmitted infection (STI) in Europe, after chlamydia. Rates of gonorrhoea infection are on the rise, with a 26% increase reported from 2017-2018 in the UK. Many people who are infected (especially women) experience no symptoms, helping the disease to spread. If the infection is left untreated, it can lead to infertility in women, and can occasionally spread to other parts of the body such as your joints, heart valves, brain or spinal cord. Resistance of these bacteria to antibiotics is rising over time, making infections hard to treat. Below, you can see rates of resistance to different antibiotics.
 
 Images and references are from the paper: Epidemiological Trends of Antibiotic Resistant Gonorrhoea in the United Kingdom Lilith K. Whittles 1, Peter J. White 1,2,3,4, John Paul 5,6 and Xavier Didelot 1, Published: 13 July 2018 Can be accessed on that link: https://www.mdpi.com/2079-6382/7/3/60

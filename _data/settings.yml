@@ -5,328 +5,261 @@
 title: Samer Kharboush
 logo:
 author: Samer Kharboush
-description: Machine Learning Engineer II | Senior Python Developer | R&D Specialist in Software Development
-email: samer.elnady2@gmail.com
-phone: +39 3299 579 551
-address: via errico petrella 20, Milan, Italy
-copyright: Copyright &copy; 2023 Designed by [samer Kharboush](https://www.linkedin.com/in/samerelnady/)
+description: "Senior AI/ML Engineer in Milan building production LLM inference, RAG and agentic systems, plus healthcare, Earth Observation and scientific AI."
+email: "samer.elnady@gmail.com"
+phone: "+39 3299 579 551"
+address: "Milan, Lombardy, Italy"
+copyright: "Copyright &copy; 2026 [Samer Kharboush](https://www.linkedin.com/in/samerelnady/)"
 
 menu:
-  - { name: About, link: "/about" }
-  - { name: Blog, link: "/blog" }
-  - { name: Portfolio, link: "/portfolio" }
-  - { name: Contact, link: "/contact" }
+  - { name: "About", link: "/about" }
+  - { name: "Blog", link: "/blog" }
+  - { name: "Portfolio", link: "/portfolio" }
+  - { name: "Contact", link: "/contact" }
 
 #-------------------------------
 # Google Analytics Section
-
-# Analytics helps you understand who visits your website.
-# Learn more at: http://support.google.com/analytics/answer/1008065
-
-# NOTE: If you want to use Google Analytics for basic web tracking: Just uncomment and enter your UA-Code here.
-
 google-analytics: # UA-XXXXXX-X
 
 #-------------------------------
 # Comment Section (Disqus)
-
-disqus-identifier: # Add your shortname for Disqus Comment. For example mr-brown
+disqus-identifier: # Disqus shortname
 
 #-------------------------------
 # Hero Section
 
 hero:
-  hero-title: Hi! I’m <br> Samer <br> Senior Machine Learning Engineer and Python Developer 
+  hero-title: "Hi! I’m <br> Samer <br> Senior AI/ML Engineer"
 
 social:
-  - { icon: "ti-facebook", link: "https://www.facebook.com/Samer.Elnady.New/" }
-  - { icon: "ti-github", link: "https://github.com/SamerKharboush/" }
-  - { icon: "ti-instagram", link: "https://www.instagram.com/samerkharboush/" }
+  - { icon: "ti-github", link: "https://github.com/SamerKharboush" }
   - { icon: "ti-linkedin", link: "https://www.linkedin.com/in/samerelnady/" }
   - { icon: "ti-twitter", link: "https://twitter.com/SamerElnady/" }
+  - { icon: "ti-instagram", link: "https://www.instagram.com/samerkharboush/" }
+  - { icon: "ti-facebook", link: "https://www.facebook.com/Samer.Elnady.New/" }
 
 #-------------------------------
-# About (Section and Page)
+# About Section (home)
 
-# About Section
-blurb: Google, IBM, Cisco, and AWS certified Machine Learning Engineer with a 4-year proven track record, specializing in cutting-edge AI systems and advanced neural networks as part of the R&D Software Development team. 
-
-Experienced in developing and optimizing machine learning software and reinforcement learning models, leveraging Python and related technologies. Adept at spearheading the design, implementation, and optimization of innovative algorithms to solve complex challenges and drive technological advancements. 
-
-Possesses a robust foundation in statistics, forecasting, and data analysis. Proficient in Python, SQL, API REST, FAST API, and diverse databases, with hands-on experience in deploying and managing advanced business data science tools. 
-
-Skilled in data visualization tools such as Excel, Power BI, Tableau, Qlik, Apache Spark, Dockers, and SAS. Eager to apply extensive senior Python experience and expertise in machine learning engineering to contribute as a Senior Machine Learning Engineer in dynamic environments.
+blurb: >-
+  Senior AI/ML Engineer at Digimat SPA in Milan, building and deploying
+  production-grade intelligent systems for enterprise, government and research
+  clients. I own delivery end to end: technical discovery, architecture, AI
+  development, agentic systems, inference optimization, LLMOps and multi-cloud
+  deployment. With an MSc in Pharmaceutical Biotechnology, Pharmacogenomics &
+  Precision Medicine from the University of Milan, I apply biomedical knowledge
+  to computational biology, drug discovery, ADMET and medical AI.
 
 blurb-btn-link: "/about"
-blurb-btn-name: know more
+blurb-btn-name: "More about me"
 
-# About Page
+#-------------------------------
+# Work Process Section (About page)
 
-# Work Process Section
 work-process:
-  - title: "Research and Plan"
+  - title: "Discover & Architect"
     icon: "assets/images/icons/plan.png"
-    content: "This is the initial stage of any data analysis and machine learning project. In this stage, you need to understand the problem that you are trying to solve and the data that you have available to solve that problem. You also need to research and understand what methods and algorithms are suitable for solving the problem, as well as what kind of data preprocessing and feature engineering is needed."
+    content: "Every engagement starts with technical discovery: understanding the domain, the data and the constraints, then designing an architecture that fits, from RAG and agentic workflows to geospatial, IoT and clinical data pipelines."
 
-  - title: "Design and Develop"
+  - title: "Build & Evaluate"
     icon: "assets/images/icons/design.png"
-    content: "In this stage, you will design and implement the solution based on the research and plan from the previous stage. You will need to implement the preprocessing and feature engineering techniques, as well as selecting and training a suitable machine learning model. You will also need to evaluate the model's performance and fine-tune it if necessary."
+    content: "I develop models, APIs and pipelines in Python and TypeScript and make quality measurable with regression and hallucination checks, leakage validation, calibrated evaluation and tracing, so results can be trusted rather than inflated."
 
-  - title: "Deploy and visualization"
+  - title: "Deploy & Hand Over"
     icon: "assets/images/icons/print.png"
-    content: "Once you have a working machine learning model, you will need to deploy it in a real-world setting. This could involve integrating the model into an application, dashboard, website, or any other platform. In this stage, you will also need to visualize the results of the model to provide meaningful insights to the users."
-
-# My Team Section
-#team:
- # - title: "Jack Schenziwe"
-  #  image: "assets/images/team/member-1.png"
-  #  designation: "Project Manager"
-
-  #- title: "Julias Carlie"
-  #  image: "assets/images/team/member-2.png"
-  #  designation: "Web Developer"
-
-  #- title: "John Doe"
-  #  image: "assets/images/team/member-3.png"
-  #  designation: "Designer"
+    content: "Systems ship as containerized microservices with Docker, Kubernetes, Terraform and Harness CI/CD across AWS, Azure, GCP or on-premise, with monitoring, runbooks and a clean client handover."
 
 #-------------------------------
 # Skills Section
 
 skills-title: Skills
 skills:
-  - { name: Deep Reinforcement Learning, color: "#fdb157", value: "95%" }
-  - { name: Machine Learning models, color: "#9473e6", value: "90%" }
-  - { name: Deep Learning models, color: "#bdecf6", value: "90%" }
-  - { name: Natural Language Processing, color: "#ffbcaa", value: "70%" }
+  - { name: "LLMs & Agentic AI", color: "#fdb157", value: "95%" }
+  - { name: "Deep Learning & CV", color: "#9473e6", value: "90%" }
+  - { name: "MLOps & Inference", color: "#bdecf6", value: "90%" }
+  - { name: "Biomedical AI", color: "#ffbcaa", value: "85%" }
 
 #-------------------------------
-# Exprerience Section
+# Experience Section
 
 experience-title: Experience
 experience:
-  - {
-      name: HVAC, robotics & DDPG,
-      icon: "icon-1.png",
-      date: "Jan 2019 - Feb 2020",
-      organization: "Upwork",
-    }
-  - {
-      name: Machine learning engineer,
-      icon: "icon-2.png",
-      date: "Feb 2020 - Feb 2021",
-      organization: "Luxury Items Incorporation",
-    }
-  - {
-      name: Data Science researcher,
-      icon: "icon-3.png",
-      date: "Feb 2021 - Present",
-      organization: "Fondazione Bruno Kessler - FBK",
-    }
+  - name: "Senior Machine Learning Engineer"
+    icon: "icon-1.png"
+    date: "Feb 2024 - Present"
+    organization: "Digimat SPA"
+
+  - name: "Machine Learning Engineer"
+    icon: "icon-2.png"
+    date: "Aug 2023 - Feb 2024"
+    organization: "ReLOG3P"
+
+  - name: "Research Intern"
+    icon: "icon-3.png"
+    date: "Mar 2021 - Aug 2023"
+    organization: "Fondazione Bruno Kessler (FBK)"
+
+  - name: "Machine Learning Specialist"
+    icon: "icon-1.png"
+    date: "Jan 2020 - Mar 2022"
+    organization: "Luxury Items Incorporated"
 
 #-------------------------------
 # Education Section
 
 education-title: Education
 education:
-  - {
-      name: IBM Databases and SQL for Data Science with Python (with Honors),
-      date: "2023",
-      organization: "IBM",
-    }
-  - {
-      name: Data Science with Python,
-      date: "2023",
-      organization: "CISCO",
-    }
-  - {
-      name: Google Data Analytics Professional Certificate,
-      date: "2022",
-      organization: "Google Career Certificates",
-    }
-  - {
-      name:  The Elements of Data Science,
-      date: "2022",
-      organization: "Amazon Web Services (AWS)",
-    }
-  - {
-      name: Master degree of pharmaceutical biotechnology and precision medicine,
-      date: "2022",
-      organization: "Università degli studi di Milano",
-    }
-  - {
-      name: Bachelor of Clinical Pharmacy,
-      date: "2017",
-      organization: "Università degli studi di zagazig",
-    }
+  - name: "MSc Pharmaceutical Biotechnology, Pharmacogenomics & Precision Medicine"
+    date: "2022"
+    organization: "University of Milan (Università degli Studi di Milano)"
+
+  - name: "BPharm, Bachelor of Clinical Pharmacy"
+    date: "2017"
+    organization: "Zagazig University"
+
+  - name: "IBM Databases and SQL for Data Science with Python (with Honors)"
+    date: "2023"
+    organization: "IBM"
+
+  - name: "Data Science with Python"
+    date: "2023"
+    organization: "Cisco"
+
+  - name: "Google Data Analytics Professional Certificate"
+    date: "2022"
+    organization: "Google Career Certificates"
+
+  - name: "The Elements of Data Science"
+    date: "2022"
+    organization: "Amazon Web Services (AWS)"
 
 #-------------------------------
 # Services Section
 
 services-title: Services
 services:
-  - {
-      name: Big Data Analysis,
-      icon: ti-dashboard,
-      description: "Data is a powerful tool that shapes our future. Data Science is the science of making use of data to drive decisions. Build predictive models to analyze massive volumes of data to make sense of it. Develop dashboards which are interactive and provide insight into what's happening within your system.",
-      active: ,# Add true to select section
-    }
-  - {
-      name: Machine Learning Models,
-      icon: ti-settings,
-      description: "Building ML models using strong background in statistical analysis, applied machine learning and data science. with proficient experience in scikit learn and pytorch, fastai and tensorflow building deep neural networks that can extract important insights from your big data by identifying trends and patterns.",
-      active: true, # Add true to select section
-    }
-  - {
-      name: Deep Learning Models,
-      icon: ti-panel,
-      description: "With experience in computer vision and machine learning models building, with proficiency in scikit learn, pytorch and fastai. Proficient in statistical analysis and deep learning. Adept at images and clinical images large data sets to identify trends, patterns and insights to inform healthcare and business decisions building predictive models.",
-      active: ,# Add true to select section
-    }
+  - name: "LLM Inference & Agentic AI"
+    icon: "ti-comments"
+    description: "Production LLM platforms: inference optimization (quantization, batching, KV-cache tuning), RAG with Qdrant, GraphRAG and Self-RAG, LangChain/LangGraph multi-agent workflows, tool calling, LoRA fine-tuning and private on-premise deployments with Ollama."
+    active: false
+
+  - name: "Healthcare & Scientific AI"
+    icon: "ti-pulse"
+    description: "Clinical and biomedical AI grounded in pharmaceutical science: FHIR R4/R5 and SNOMED CT integration, medical imaging, biomedical telemetry, omics pipelines and auditable ADMET screening for drug discovery."
+    active: true
+
+  - name: "MLOps, LLMOps & Cloud"
+    icon: "ti-cloud"
+    description: "End-to-end delivery from discovery to handover: evaluation and observability, MLflow and DVC, Docker, Kubernetes, Terraform and Harness CI/CD across AWS, Azure and GCP, plus geospatial and IoT data pipelines with Xarray and Dask."
+    active: false
 
 #-------------------------------
-# Portfolio (Section and Page)
 # Portfolio Home Section
+
 portfolio-home-items:
-  - image: "assets/images/portfolio/item-13.jpg"
-    url: "https://samerkharboush.github.io/2022/05/26/amazon-increase-income-1.5-million-copy-2/"
-
-  - image: "assets/images/portfolio/item-9.png"
-    url: "https://samerkharboush.github.io/2022/11/19/amazon-increase-income-1.5-million-copy-4/"
-
-  - image: "assets/images/portfolio/item-10.png"
-    url: "https://samerkharboush.github.io/2017/05/26/Disease-diagnosing-Prediction/"
-
   - image: "assets/images/portfolio/item-11.jpg"
-    url: "https://samerkharboush.github.io/2017/05/26/amazon-increase-income-1.5-million-copy-5/"
-
+    url: "/2026/11/30/xeonllm-llm-inference-agentic-ai-platform/"
   - image: "assets/images/portfolio/item-12.png"
-    url: "https://samerkharboush.github.io/2022/09/26/amazon-increase-income-1.5-million-copy-3/"
+    url: "/2026/11/28/space2sea-earth-observation-maritime-ai/"
+  - image: "assets/images/portfolio/item-13.jpg"
+    url: "/2026/11/27/care4you-healthcare-ai-fhir-snomed/"
+  - image: "assets/images/blog/disease.png"
+    url: "/2026/11/29/aipl-auditable-admet-screening-platform/"
+  - image: "assets/images/blog/Dall-e.png"
+    url: "/2026/11/25/studio-cuscito-on-premise-fiscal-rag-assistant/"
+  - image: "assets/images/portfolio/item-9.png"
+    url: "/2026/11/23/enea-iot-telemetry-reinforcement-learning/"
 
+#-------------------------------
 # Portfolio Page
+
 portfolio-label:
-  - { title: "Deep reinforcement learning", type: "Analysis" }
-  - { title: "Machine Learning", type: "ML" }
-  - { title: "Deep Learning", type: "DL" }
+  - { title: "LLM & Agentic AI", type: "llm" }
+  - { title: "Healthcare & Bio AI", type: "health" }
+  - { title: "Earth Observation & IoT", type: "eo-iot" }
+  - { title: "Open Source", type: "oss" }
 
 portfolio-items:
   - image: "assets/images/portfolio/item-11.jpg"
-    url: "https://samerkharboush.github.io/2017/05/26/amazon-increase-income-1.5-million-copy-5/"
+    url: "/2026/11/30/xeonllm-llm-inference-agentic-ai-platform/"
     portfolio-type:
-      - type: "Analysis"
-      - type: "ML"
-
-  - image: "assets/images/portfolio/item-8.png"
-    url: "#"
-    portfolio-type:
-      - type: "ML"
-
-  - image: "assets/images/portfolio/item-1.png"
-    url: "#"
-    portfolio-type:
-      - type: "Analysis"
-
-  - image: "assets/images/portfolio/item-6.png"
-    url: "#"
-    portfolio-type:
-      - type: "Analysis"
-      - type: "DL"
-
-  - image: "assets/images/portfolio/item-9.png"
-    url: "https://samerkharboush.github.io/2022/11/19/amazon-increase-income-1.5-million-copy-4/"
-    portfolio-type:
-      - type: "Analysis"
-
-  - image: "assets/images/portfolio/item-10.png"
-    url: "https://samerkharboush.github.io/2017/05/26/Disease-diagnosing-Prediction/"
-    portfolio-type:
-      - type: "DL"
-
+      - type: "llm"
+      - type: "oss"
   - image: "assets/images/portfolio/item-12.png"
-    url: "https://samerkharboush.github.io/2022/09/26/amazon-increase-income-1.5-million-copy-3/"
+    url: "/2026/11/28/space2sea-earth-observation-maritime-ai/"
     portfolio-type:
-      - type: "ML"
-
-  - image: "assets/images/portfolio/item-11.jpg"
-    url: "https://samerkharboush.github.io/2017/05/26/amazon-increase-income-1.5-million-copy-5/"
-    portfolio-type:
-      - type: "Analysis"
-      - type: "ML"
-      - type: "DL"
-
+      - type: "eo-iot"
   - image: "assets/images/portfolio/item-13.jpg"
-    url: "https://samerkharboush.github.io/2022/05/26/amazon-increase-income-1.5-million-copy-2/"
+    url: "/2026/11/27/care4you-healthcare-ai-fhir-snomed/"
     portfolio-type:
-      - type: "DL"
+      - type: "health"
+      - type: "eo-iot"
+  - image: "assets/images/blog/disease.png"
+    url: "/2026/11/29/aipl-auditable-admet-screening-platform/"
+    portfolio-type:
+      - type: "health"
+      - type: "oss"
+  - image: "assets/images/blog/Dall-e.png"
+    url: "/2026/11/25/studio-cuscito-on-premise-fiscal-rag-assistant/"
+    portfolio-type:
+      - type: "llm"
+  - image: "assets/images/portfolio/item-9.png"
+    url: "/2026/11/23/enea-iot-telemetry-reinforcement-learning/"
+    portfolio-type:
+      - type: "eo-iot"
+  - image: "assets/images/blog/cad.jpg"
+    url: "/2022/05/26/fbk-coronary-artery-disease-cardiac-mri/"
+    portfolio-type:
+      - type: "health"
+  - image: "assets/images/portfolio/item-12.png"
+    url: "/2026/11/22/grano-crea-agricultural-ai/"
+    portfolio-type:
+      - type: "eo-iot"
+  - image: "assets/images/portfolio/item-11.jpg"
+    url: "/2026/11/24/dha-private-llm-rag-infrastructure/"
+    portfolio-type:
+      - type: "llm"
+  - image: "assets/images/blog/resist.png"
+    url: "/2017/05/26/antibiotic-resistance-dna-sequence-prediction/"
+    portfolio-type:
+      - type: "health"
+      - type: "oss"
+  - image: "assets/images/blog/ecg.PNG"
+    url: "/2017/05/26/ecg-heartbeat-classification/"
+    portfolio-type:
+      - type: "health"
+      - type: "oss"
+  - image: "assets/images/blog/Dall-e.png"
+    url: "/2026/11/21/open-source-xenon-xeonllm-repositories/"
+    portfolio-type:
+      - type: "oss"
+      - type: "llm"
 
 #-------------------------------
 # Testimonials Section
-
-testimonial-items:
-  - name: "Jesica Gomez"
-    image: "assets/images/testimonial/client-1.png"
-    designation: "CEO, Funder"
-    content: "As a data analyst that wants to have a dashboard that collects data from various different sources and organizes them in a way that helps with the decision making process. They want their dashboard to help them analyze the data in real time and suggest new ways to collect more information.."
-
-  - name: "Beluxuria Logistics"
-    image: "assets/images/testimonial/member-2.png"
-    designation: "Sales department"
-    content: "Business owners using Data driven sales decsion that want to make better decisions on how to target different audiences. They want to use machine learning models to help them determine which marketing channels are most effective for their audience. They want to see the results of these models in an interactive data dashboard."
+# Intentionally omitted (empty list would still render the section).
 
 #-------------------------------
-# Client Slider Section
+# Tech-stack logo slider
 
 client-slider-items:
-  - logo: "assets/images/clients-logo/download.png"
+  - logo: "assets/images/clients-logo/download (3).png"   # Python
     url: "#"
-
-  - logo: "assets/images/clients-logo/download (18).png"
+  - logo: "assets/images/clients-logo/download (2).png"   # PyTorch
     url: "#"
-
-  - logo: "assets/images/clients-logo/download (2).png"
+  - logo: "assets/images/clients-logo/download (18).png"  # TensorFlow
     url: "#"
-
-  - logo: "assets/images/clients-logo/download (3).png"
+  - logo: "assets/images/clients-logo/download (5).png"   # scikit-learn
     url: "#"
-
-  - logo: "assets/images/clients-logo/download (4).png"
+  - logo: "assets/images/clients-logo/download (4).png"   # pandas
     url: "#"
-
-  - logo: "assets/images/clients-logo/download (5).png"
+  - logo: "assets/images/clients-logo/download (12).png"  # Flask
     url: "#"
-
-  - logo: "assets/images/clients-logo/download (19).png"
-    url: "#"
-
-  - logo: "assets/images/clients-logo/download (17).png"
-    url: "#"
-
-  - logo: "assets/images/clients-logo/download (21).png"
-    url: "#"
-
-  - logo: "assets/images/clients-logo/download (9).png"
-    url: "#"
-
-  - logo: "assets/images/clients-logo/download (10).png"
-    url: "#"
-  
-  - logo: "assets/images/clients-logo/download (11).png"
-    url: "#"
-  
-  - logo: "assets/images/clients-logo/download (12).png"
-    url: "#"
-  
-  - logo: "assets/images/clients-logo/download (13).png"
-    url: "#"
-  
-  - logo: "assets/images/clients-logo/download (14).png"
-    url: "#"
-  
-  - logo: "assets/images/clients-logo/download (15).png"
+  - logo: "assets/images/clients-logo/images6.png"        # SQL
     url: "#"
 
 #-------------------------------
 # Contact Section
 
 contact-title: Contact Info
-contact-email: samer.kharboush@studenti.unimi.it
+contact-email: "samer.elnady@gmail.com"
